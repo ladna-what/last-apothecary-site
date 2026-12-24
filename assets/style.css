@@ -1,0 +1,23 @@
+@font-face{font-family:Fell;src:url(im-fell-english.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;src:url(cormorant-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cormorant;font-weight:700;src:url(cormorant-700.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#2a190e;color:#f3e6cc;font:500 1.3rem/1.5 Cormorant,Georgia,serif}
+a{color:inherit;text-underline-offset:.18em}
+a:focus-visible{outline:2px solid #e8c37a;outline-offset:3px}
+h1,h2{font-family:Fell,Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
+header{max-width:42rem;margin:0 auto;padding:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center}
+header .home{display:flex;align-items:center;gap:.7rem;margin-right:auto;font-family:Fell,Georgia,serif;text-decoration:none}
+header img{width:44px;height:44px;border-radius:10px}
+main{max-width:42rem;margin:0 auto 3rem;padding:2rem 1.5rem;background:#f3e6cc;color:#33200f;overflow-wrap:break-word}
+main h1{font-size:2.3rem;margin:0 0 1.2rem}
+main h2{font-size:1.6rem;margin:2.2rem 0 .6rem}
+main p,main ul{margin:0 0 1rem}main ul{padding-left:1.3rem}main li{margin-bottom:.35rem}
+main strong{font-weight:700}
+main a{color:#7a1f1c}
+@media(max-width:30rem){header .home{flex-basis:100%}main h1{font-size:1.9rem}}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:2rem 1.5rem;background:linear-gradient(#2a190e00 35%,#2a190ef2 72%),url(shop.webp) center top/cover no-repeat #2a190e}
+.hero img{width:96px;height:96px;border-radius:22px}
+.hero h1{font-size:clamp(2.4rem,10vw,4rem);margin:1rem 0 .5rem}
+.hero p{max-width:30rem;margin:0 0 1.5rem}
+.hero nav{display:flex;gap:2rem}

@@ -4,16 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Last Apothecary</title>
-<meta name="description" content="A cozy water sort puzzle set in an old candlelit shop.">
+<meta name="description" content="A water sort puzzle by candlelight, coming soon to iPhone. Try an order on the page.">
+<meta name="theme-color" content="#1f120a">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="hero">
-<img src="assets/icon.png" alt="">
-<h1>The Last Apothecary</h1>
-<p>A cozy water sort puzzle set in an old candlelit shop. Coming to iPhone.</p>
-<nav><a href="support/">Support</a><a href="privacy/">Privacy Policy</a></nav>
+<header class="shop">
+<h1><span class="the">The Last</span><span class="name">Apothecary</span></h1>
+<svg viewBox="0 0 320 32" aria-hidden="true"><path d="M50 16h98m26 0h96M160 4l12 12-12 12-12-12z"/></svg>
+<p>A water sort puzzle by candlelight. Pour like onto like, cork the vial, send the order out.</p>
+<p class="soon">Coming soon to iPhone</p>
+</header>
+<main>
+<section class="try" id="try" hidden aria-labelledby="order-title">
+<div class="bench">
+<div class="note"><h2 id="order-title"></h2><p id="order-note"></p><p class="sign">Master Quillfeather</p></div>
+<div class="table" id="table">
+<div class="row" id="row"></div>
+<canvas id="stream" aria-hidden="true"></canvas>
+<div class="under"><p id="status" role="status"></p><button type="button" id="undo">Undo</button><button type="button" id="next" hidden></button></div>
 </div>
+</div>
+</section>
+<section class="rooms" aria-label="The three chapters">
+<article class="room"><div class="jar " aria-hidden="true"><span class="art"><img class="art-glass" src="assets/vials/empty.webp" alt=""><img class="layer" src="assets/vials/moonwater-0.webp" alt=""><img class="layer" src="assets/vials/saffron-1.webp" alt=""><img class="layer" src="assets/vials/rosehip-2.webp" alt=""><img class="layer" src="assets/vials/verdigris-3.webp" alt=""><span class="mark" style="--i:0"><img class="glyph" src="assets/glyph-moonwater.png" alt=""></span><span class="mark" style="--i:1"><img class="glyph" src="assets/glyph-saffron.png" alt=""></span><span class="mark" style="--i:2"><img class="glyph" src="assets/glyph-rosehip.png" alt=""></span><span class="mark" style="--i:3"><img class="glyph" src="assets/glyph-verdigris.png" alt=""></span></span></div><div><p class="num">Chapter I</p><h2>The Apprentice’s Bench</h2><p>Six essences and one empty vial. That vial is your whole workspace, so spend it wisely.</p></div></article>
+<article class="room cellar"><div class="jar " aria-hidden="true"><span class="art"><img class="art-glass" src="assets/vials/empty.webp" alt=""><img class="layer veiled" src="assets/vials/saffron-0.webp" alt=""><img class="layer veiled" src="assets/vials/saffron-1.webp" alt=""><img class="layer veiled" src="assets/vials/saffron-2.webp" alt=""><img class="layer" src="assets/vials/saffron-3.webp" alt=""><span class="mark" style="--i:0"><span class="q">?</span></span><span class="mark" style="--i:1"><span class="q">?</span></span><span class="mark" style="--i:2"><span class="q">?</span></span><span class="mark" style="--i:3"><img class="glyph" src="assets/glyph-saffron.png" alt=""></span></span></div><div><p class="num">Chapter II</p><h2>Down in the Cellar</h2><p>Dust hides the lower layers. Pour off the top to see what lies beneath, and remember what you find.</p></div></article>
+<article class="room attic"><div class="jar pewter" aria-hidden="true"><span class="art"><img class="art-glass" src="assets/vials/empty.webp" alt=""><img class="layer" src="assets/vials/moonwater-0.webp" alt=""><img class="layer" src="assets/vials/moonwater-1.webp" alt=""><span class="mark" style="--i:0"><img class="glyph" src="assets/glyph-moonwater.png" alt=""></span><span class="mark" style="--i:1"><img class="glyph" src="assets/glyph-moonwater.png" alt=""></span></span><span class="band"><svg viewBox="0 0 24 24"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></span></div><div><p class="num">Chapter III</p><h2>The Pewter Shelf</h2><p>Pewter flasks take essence in and never give it back. Decide what belongs in each before you pour.</p></div></article>
+</section>
+<section class="quiet"><div>
+<h2>No clock on the wall</h2>
+<p>There are no timers and no lives. Undo is always free, and your table waits exactly as you left it.</p>
+<p>Each chapter has its own music, and every finished vial closes with a cork. Every order comes with a note from the master, and the last one ends the story.</p>
+<p>Sixty orders in all. The first twelve are free, and one purchase opens the rest for good. No ads, no subscription.</p>
+</div></section>
+</main>
+<footer><a href="support/">Support</a><a href="privacy/">Privacy Policy</a></footer>
+<script src="assets/play.js" defer></script>
 </body>
 </html>
